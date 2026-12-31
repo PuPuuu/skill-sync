@@ -1,0 +1,7 @@
+# Only publish the companion source, documentation and test harness.
+/*
+!/.gitignore
+!/README.md
+!/Makefile
+!/auto-share.rb
+!/test.rb
